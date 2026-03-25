@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mobile.css">
+    <link rel="stylesheet" href="font/css/all.css">
+    <title>Promo</title>
+</head>
+<body>
+
+<nav class="navbar">
+<h2>🛒 Supermarket Discount card</h2>
+</nav>
+
+<main class="container">
+
+<h2 class="section-title">Select Category</h2>
+
+<!-- Category Buttons -->
+<div class="category-box">
+<button onclick="showCategory('drinks')">Drinks</button>
+<button onclick="showCategory('beverages')">Beverages</button>
+<button onclick="showCategory('groceries')">Groceries</button>
+<button onclick="showCategory('biscuits')">Biscuits</button>
+<button onclick="showCategory('soap')">Soaps & Toothpaste</button>
+</div>
+
+<!-- Cards -->
+<div id="cardContainer"></div>
+
+</main>
+<div class="cart-box">
+<h3>🛒 Your Cart</h3>
+<ul id="cartList"></ul>
+<button onclick="checkout()">Checkout</button>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+<p>© 2026 Promo Store | Designed by Michael</p>
+</footer>
+</body>
+<script src="js/script.js"></script>
+</html>

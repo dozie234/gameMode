@@ -1,0 +1,203 @@
+/* ===== GLOBAL ===== */
+
+body{
+margin:0;
+font-family: "Segoe UI", sans-serif;
+background: radial-gradient(circle,#0f172a,#020617);
+color:white;
+text-align:center;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar{
+background: linear-gradient(90deg,#ff3c3c,#ff9900);
+padding:20px;
+font-size:24px;
+font-weight:bold;
+box-shadow:0 5px 20px rgba(0,0,0,0.4);
+}
+
+/* ===== CONTAINER ===== */
+
+.container{
+padding:50px 20px;
+}
+
+/* ===== TITLE ===== */
+
+.section-title{
+font-size:28px;
+margin-bottom:40px;
+}
+
+/* ===== CATEGORY BUTTONS ===== */
+
+.category-box{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:18px;
+margin-bottom:50px;
+}
+
+.category-box button{
+padding:15px 32px;
+border:none;
+border-radius:35px;
+background: linear-gradient(135deg,#ff9900,#ff3c3c);
+color:white;
+font-weight:bold;
+font-size:16px;
+cursor:pointer;
+transition:0.4s;
+box-shadow:0 0 15px rgba(255,120,0,0.4);
+}
+
+.category-box button:hover{
+transform:translateY(-4px) scale(1.05);
+}
+
+/* ===== CARD GRID ===== */
+
+#cardContainer{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:40px;
+justify-items:center;
+}
+
+/* ===== CARD STYLE ===== */
+
+.card{
+width:230px;
+height:260px;
+perspective:1000px;
+cursor:pointer;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card-inner{
+width:100%;
+height:100%;
+position:relative;
+transition:0.8s ease;
+transform-style:preserve-3d;
+}
+
+/* Flip */
+
+.card.flipped .card-inner{
+transform:rotateY(180deg);
+}
+
+/* Card Faces */
+
+.card-front,.card-back{
+position:absolute;
+width:100%;
+height:100%;
+backface-visibility:hidden;
+border-radius:22px;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:25px;
+font-weight:bold;
+font-size:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Front */
+
+.card-front{
+background: linear-gradient(135deg,#ff9900,#ff3c3c);
+}
+
+/* Back */
+
+.card-back{
+background: linear-gradient(135deg,#22c55e,#0ea5e9);
+transform:rotateY(180deg);
+}
+
+/* Footer */
+
+.footer{
+margin-top:80px;
+padding:30px;
+background:#020617;
+color:#94a3b8;
+}
+
+/* ===== CART BOX ===== */
+
+.cart-box{
+margin-top:50px;
+padding:20px;
+border-radius:20px;
+background: rgba(255,255,255,0.05);
+backdrop-filter: blur(10px);
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+max-width:500px;
+margin-left:auto;
+margin-right:auto;
+}
+
+/* Cart Title */
+
+.cart-box h3{
+margin-bottom:15px;
+}
+
+/* Cart List */
+
+#cartList{
+list-style:none;
+padding:0;
+margin:0 0 20px 0;
+max-height:200px;
+overflow-y:auto;
+}
+
+/* Each Item */
+
+#cartList li{
+background: rgba(255,255,255,0.08);
+margin:8px 0;
+padding:10px;
+border-radius:10px;
+font-size:14px;
+}
+
+/* ===== CHECKOUT BUTTON ===== */
+
+.cart-box button{
+width:100%;
+padding:14px;
+border:none;
+border-radius:12px;
+background: linear-gradient(135deg,#22c55e,#16a34a);
+color:white;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Hover Effect */
+
+.cart-box button:hover{
+transform:translateY(-2px) scale(1.02);
+}
+
+/* Active Click */
+
+.cart-box button:active{
+transform:scale(0.98);
+}

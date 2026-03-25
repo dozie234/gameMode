@@ -1,0 +1,45 @@
+@media(max-width:768px){
+
+.category-box button{
+width:90%;
+}
+
+#cardContainer{
+grid-template-columns:1fr;
+}
+
+.card{
+width:90%;
+}
+#cardContainer{
+display:flex;
+overflow-x:auto;
+gap:25px;
+padding:15px;
+scroll-snap-type:x mandatory;
+scroll-behavior:smooth;
+}
+
+/* Hide scrollbar but keep scrolling */
+
+#cardContainer::-webkit-scrollbar{
+height:4px;
+}
+
+#cardContainer::-webkit-scrollbar-thumb{
+background:orange;
+border-radius:20px;
+}
+
+/* Card mobile sizing */
+
+.card{
+flex:0 0 85%;
+scroll-snap-align:center;
+transition:0.4s ease;
+}
+
+.card:hover{
+transform:translateY(-5px) scale
+}
+}
